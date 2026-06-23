@@ -1,0 +1,18 @@
+Ex 01
+Créez un fichier nommé testShell00 dans votre répertoire de soumission.
+Trouvez un moyen pour que le résultat ressemble à ceci (à l'exception de la ligne « total 1 ») :
+Une fois que vous avez terminé les étapes précédentes, exécutez la commande suivante pour créer
+le fichier à soumettre :
+
+ Ne vous inquiétez pas de ce qui apparaît à la place de « XX ».
+• Une année sera acceptée à la place de l'heure dans l'horodatage du fichier.
+
+Ex 03
+Créez votre propre clé SSH. Une fois cela fait :
+◦ Ajoutez votre clé publique à votre référentiel dans un fichier nommé id_rsa_pub.
+◦ Mettez à jour votre clé SSH sur l'intranet. Cela vous permettra de pousser le référentiel
+vers notre serveur git.
+
+Ex 05
+Créez un script shell qui affiche les identifiants des 5 dernières validations dans votre référentiel Git.
+Votre script sera testé dans notre propre environnement.

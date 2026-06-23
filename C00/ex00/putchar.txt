@@ -1,0 +1,7 @@
+La fonction putchar() en programmation C est la fonction de sortie qui est utilisée pour écrire le(s) caractère(s) dans la sortie standard et afficher ce(s) caractère(s) dans la console. Cette fonction est incluse par la bibliothèque standard d'entrée/sortie qui est le fichier d'en-tête <stdio.h>. Cette fonction utilise une syntaxe simple dans le langage C qui est donnée comme :
+
+int putchar(int char);
+Paramètre : Cette fonction accepte un seul paramètre qui est le caractère requis pour écrire sur le flux de sortie.
+
+Valeur de retour: En cas de succès, la fonction renvoie un caractère non signé à la console. Sinon, elle retourne EOF.
+
